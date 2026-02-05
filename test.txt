@@ -1,0 +1,22 @@
+ONLINE LIBRARY MANAGEMENT SYSTEM - TEST CASES
+
+POSITIVE TEST CASES
+1. Borrowing an available book by a registered user
+   - Expected Result: Book is borrowed successfully
+
+2. Returning a borrowed book
+   - Expected Result: Book is returned successfully
+
+3. Displaying all books
+   - Expected Result: All books with correct status are shown
+
+
+NEGATIVE TEST CASES
+1. Borrowing a book that is already borrowed
+   - Expected Result: Error message is displayed
+
+2. Returning a book that was not borrowed by the user
+   - Expected Result: Error message is displayed
+
+3. Borrowing or returning a book with invalid user ID
+   - Expected Result: Operation is rejected
